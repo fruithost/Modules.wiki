@@ -3,10 +3,10 @@ If you wan't to provide an own Modules Repository, you have two options:
 * Using your own Website or Domain
 
 On both methods, following files are required and must be available at the HTTP-Endpoint:
-* `modules.list`
-* `modules.packages`
- * `<module>`.zip
-* `<module>`
+* `/modules.list`
+* `/modules.packages/`
+* `/modules.packages/<module>`.zip
+* `/<module>/`
 
 # Add your Repository
 > fruithost repository add `https://github.com/<User>/<Repository>/`
